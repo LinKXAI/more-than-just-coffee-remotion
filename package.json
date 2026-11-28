@@ -1,0 +1,7 @@
+{
+  "name":"more-than-just-coffee-motion",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"start":"remotion studio src/index.jsx","render":"remotion render src/index.jsx Coffee out/coffee.mp4 --concurrency=2"},
+  "dependencies":{"@remotion/cli":"4.0.438","remotion":"4.0.438","react":"18.3.1","react-dom":"18.3.1"}
+}

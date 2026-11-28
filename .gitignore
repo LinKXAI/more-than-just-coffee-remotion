@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+.env*
+
+public/assets/
+*.mp4
+*.m4a
+__pycache__/
